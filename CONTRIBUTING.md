@@ -39,7 +39,7 @@ the project, whether you're a maintainer or an external contributor.
 
 Before you get started, ensure you have the following installed:
 
-- **Node.js**: >=20.18.2 <=22.x.x. You can check your Node.js version using:
+- **Node.js**: Use a version in the `engines.node` range in [`package.json`](./package.json). Check your Node.js version with:
   ```bash
   node -v
   ```
