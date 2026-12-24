@@ -23,7 +23,7 @@
     "@tailwindcss/postcss": "^4.3.3",
     "eslint": "^9.21.0",
     "eslint-config-next": "16.3.1",
-    "postcss": "^8.5.14",
+    "postcss": "^8.5.35",
     "tailwindcss": "^4.3.3",
     "typescript": "^6.0.3"
   },
